@@ -1,0 +1,260 @@
+{
+ "frames": [
+  {
+   "filename": "simit 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 300
+  },
+  {
+   "filename": "simit 1.aseprite",
+   "frame": {
+    "x": 14,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 80
+  },
+  {
+   "filename": "simit 2.aseprite",
+   "frame": {
+    "x": 28,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 80
+  },
+  {
+   "filename": "simit 3.aseprite",
+   "frame": {
+    "x": 42,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 80
+  },
+  {
+   "filename": "simit 4.aseprite",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 80
+  },
+  {
+   "filename": "simit 5.aseprite",
+   "frame": {
+    "x": 70,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  },
+  {
+   "filename": "simit 6.aseprite",
+   "frame": {
+    "x": 84,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  },
+  {
+   "filename": "simit 7.aseprite",
+   "frame": {
+    "x": 98,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  },
+  {
+   "filename": "simit 8.aseprite",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "simit 9.aseprite",
+   "frame": {
+    "x": 126,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "simit 10.aseprite",
+   "frame": {
+    "x": 140,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "simit 11.aseprite",
+   "frame": {
+    "x": 154,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "simit 12.aseprite",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 300
+  },
+  {
+   "filename": "simit 13.aseprite",
+   "frame": {
+    "x": 182,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 300
+  },
+  {
+   "filename": "simit 14.aseprite",
+   "frame": {
+    "x": 196,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "simit 15.aseprite",
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "simit 16.aseprite",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "simit 17.aseprite",
+   "frame": {
+    "x": 238,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  },
+  {
+   "filename": "simit 18.aseprite",
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  },
+  {
+   "filename": "simit 19.aseprite",
+   "frame": {
+    "x": 266,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "duration": 90
+  }
+ ],
+ "meta": {
+  "image": "simit.png",
+  "size": {
+   "w": 280,
+   "h": 14
+  },
+  "frameTags": [
+   {
+    "name": "butun",
+    "from": 0,
+    "to": 0,
+    "direction": "forward"
+   },
+   {
+    "name": "don",
+    "from": 1,
+    "to": 4,
+    "direction": "forward"
+   },
+   {
+    "name": "kir",
+    "from": 5,
+    "to": 7,
+    "direction": "forward"
+   },
+   {
+    "name": "parca_don",
+    "from": 8,
+    "to": 11,
+    "direction": "forward"
+   },
+   {
+    "name": "yuzen_parca",
+    "from": 12,
+    "to": 13,
+    "direction": "forward"
+   },
+   {
+    "name": "bat",
+    "from": 14,
+    "to": 16,
+    "direction": "forward"
+   },
+   {
+    "name": "kirinti",
+    "from": 17,
+    "to": 19,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Simit"
+   }
+  ]
+ }
+}

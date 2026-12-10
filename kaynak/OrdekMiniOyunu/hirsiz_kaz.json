@@ -1,0 +1,122 @@
+{
+ "frames": [
+  {
+   "filename": "hirsiz_kaz 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 200
+  },
+  {
+   "filename": "hirsiz_kaz 1.aseprite",
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 200
+  },
+  {
+   "filename": "hirsiz_kaz 2.aseprite",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 90
+  },
+  {
+   "filename": "hirsiz_kaz 3.aseprite",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 90
+  },
+  {
+   "filename": "hirsiz_kaz 4.aseprite",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 160
+  },
+  {
+   "filename": "hirsiz_kaz 5.aseprite",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 120
+  },
+  {
+   "filename": "hirsiz_kaz 6.aseprite",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 200
+  },
+  {
+   "filename": "hirsiz_kaz 7.aseprite",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 24,
+    "h": 20
+   },
+   "duration": 200
+  }
+ ],
+ "meta": {
+  "image": "hirsiz_kaz.png",
+  "size": {
+   "w": 192,
+   "h": 20
+  },
+  "frameTags": [
+   {
+    "name": "yuz",
+    "from": 0,
+    "to": 1,
+    "direction": "forward"
+   },
+   {
+    "name": "tisla",
+    "from": 2,
+    "to": 4,
+    "direction": "forward"
+   },
+   {
+    "name": "kap",
+    "from": 5,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Su"
+   },
+   {
+    "name": "Kuş"
+   },
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}

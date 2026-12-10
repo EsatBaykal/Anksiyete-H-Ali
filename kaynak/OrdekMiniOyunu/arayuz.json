@@ -1,0 +1,190 @@
+{
+ "frames": [
+  {
+   "filename": "arayuz 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 1.aseprite",
+   "frame": {
+    "x": 46,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 2.aseprite",
+   "frame": {
+    "x": 92,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 3.aseprite",
+   "frame": {
+    "x": 138,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 4.aseprite",
+   "frame": {
+    "x": 184,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 5.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "arayuz 6.aseprite",
+   "frame": {
+    "x": 276,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 300
+  },
+  {
+   "filename": "arayuz 7.aseprite",
+   "frame": {
+    "x": 322,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 300
+  },
+  {
+   "filename": "arayuz 8.aseprite",
+   "frame": {
+    "x": 368,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 300
+  },
+  {
+   "filename": "arayuz 9.aseprite",
+   "frame": {
+    "x": 414,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 220
+  },
+  {
+   "filename": "arayuz 10.aseprite",
+   "frame": {
+    "x": 460,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 220
+  },
+  {
+   "filename": "arayuz 11.aseprite",
+   "frame": {
+    "x": 506,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 300
+  },
+  {
+   "filename": "arayuz 12.aseprite",
+   "frame": {
+    "x": 552,
+    "y": 0,
+    "w": 46,
+    "h": 12
+   },
+   "duration": 300
+  }
+ ],
+ "meta": {
+  "image": "arayuz.png",
+  "size": {
+   "w": 598,
+   "h": 12
+  },
+  "frameTags": [
+   {
+    "name": "guc_bari",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   },
+   {
+    "name": "simit_ikon",
+    "from": 6,
+    "to": 6,
+    "direction": "forward"
+   },
+   {
+    "name": "kalp_dolu",
+    "from": 7,
+    "to": 7,
+    "direction": "forward"
+   },
+   {
+    "name": "kalp_bos",
+    "from": 8,
+    "to": 8,
+    "direction": "forward"
+   },
+   {
+    "name": "hedef",
+    "from": 9,
+    "to": 10,
+    "direction": "forward"
+   },
+   {
+    "name": "ordek_ikon",
+    "from": 11,
+    "to": 11,
+    "direction": "forward"
+   },
+   {
+    "name": "nisan_noktasi",
+    "from": 12,
+    "to": 12,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Arayüz"
+   }
+  ]
+ }
+}

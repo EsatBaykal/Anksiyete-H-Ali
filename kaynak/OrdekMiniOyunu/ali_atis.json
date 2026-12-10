@@ -1,0 +1,161 @@
+{
+ "frames": [
+  {
+   "filename": "ali_atis 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 400
+  },
+  {
+   "filename": "ali_atis 1.aseprite",
+   "frame": {
+    "x": 20,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 400
+  },
+  {
+   "filename": "ali_atis 2.aseprite",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ali_atis 3.aseprite",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ali_atis 4.aseprite",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 80
+  },
+  {
+   "filename": "ali_atis 5.aseprite",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 80
+  },
+  {
+   "filename": "ali_atis 6.aseprite",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 80
+  },
+  {
+   "filename": "ali_atis 7.aseprite",
+   "frame": {
+    "x": 140,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ali_atis 8.aseprite",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ali_atis 9.aseprite",
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 300
+  },
+  {
+   "filename": "ali_atis 10.aseprite",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 300
+  }
+ ],
+ "meta": {
+  "image": "ali_atis.png",
+  "size": {
+   "w": 220,
+   "h": 28
+  },
+  "frameTags": [
+   {
+    "name": "bekle",
+    "from": 0,
+    "to": 1,
+    "direction": "forward"
+   },
+   {
+    "name": "nisan",
+    "from": 2,
+    "to": 3,
+    "direction": "forward"
+   },
+   {
+    "name": "at",
+    "from": 4,
+    "to": 6,
+    "direction": "forward"
+   },
+   {
+    "name": "sevinc",
+    "from": 7,
+    "to": 8,
+    "direction": "forward"
+   },
+   {
+    "name": "utan",
+    "from": 9,
+    "to": 10,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Ali"
+   },
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}

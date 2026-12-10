@@ -1,0 +1,102 @@
+{
+ "frames": [
+  {
+   "filename": "yavru_ordek 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 150
+  },
+  {
+   "filename": "yavru_ordek 1.aseprite",
+   "frame": {
+    "x": 10,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 150
+  },
+  {
+   "filename": "yavru_ordek 2.aseprite",
+   "frame": {
+    "x": 20,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 120
+  },
+  {
+   "filename": "yavru_ordek 3.aseprite",
+   "frame": {
+    "x": 30,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 160
+  },
+  {
+   "filename": "yavru_ordek 4.aseprite",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 200
+  },
+  {
+   "filename": "yavru_ordek 5.aseprite",
+   "frame": {
+    "x": 50,
+    "y": 0,
+    "w": 10,
+    "h": 13
+   },
+   "duration": 200
+  }
+ ],
+ "meta": {
+  "image": "yavru_ordek.png",
+  "size": {
+   "w": 60,
+   "h": 13
+  },
+  "frameTags": [
+   {
+    "name": "yuz",
+    "from": 0,
+    "to": 1,
+    "direction": "forward"
+   },
+   {
+    "name": "yem_kap",
+    "from": 2,
+    "to": 3,
+    "direction": "forward"
+   },
+   {
+    "name": "mutlu",
+    "from": 4,
+    "to": 5,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Su"
+   },
+   {
+    "name": "Kuş"
+   },
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "frames": [
+  {
+   "filename": "su_efektleri 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "su_efektleri 1.aseprite",
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "su_efektleri 2.aseprite",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "su_efektleri 3.aseprite",
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "su_efektleri 4.aseprite",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 70
+  },
+  {
+   "filename": "su_efektleri 5.aseprite",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 110
+  },
+  {
+   "filename": "su_efektleri 6.aseprite",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 110
+  },
+  {
+   "filename": "su_efektleri 7.aseprite",
+   "frame": {
+    "x": 168,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 110
+  },
+  {
+   "filename": "su_efektleri 8.aseprite",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 110
+  },
+  {
+   "filename": "su_efektleri 9.aseprite",
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 120
+  },
+  {
+   "filename": "su_efektleri 10.aseprite",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 120
+  },
+  {
+   "filename": "su_efektleri 11.aseprite",
+   "frame": {
+    "x": 264,
+    "y": 0,
+    "w": 24,
+    "h": 14
+   },
+   "duration": 120
+  }
+ ],
+ "meta": {
+  "image": "su_efektleri.png",
+  "size": {
+   "w": 288,
+   "h": 14
+  },
+  "frameTags": [
+   {
+    "name": "sicrama",
+    "from": 0,
+    "to": 4,
+    "direction": "forward"
+   },
+   {
+    "name": "halka",
+    "from": 5,
+    "to": 8,
+    "direction": "forward"
+   },
+   {
+    "name": "kabarcik",
+    "from": 9,
+    "to": 11,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}

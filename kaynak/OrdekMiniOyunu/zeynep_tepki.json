@@ -1,0 +1,181 @@
+{
+ "frames": [
+  {
+   "filename": "zeynep_tepki 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 280
+  },
+  {
+   "filename": "zeynep_tepki 1.aseprite",
+   "frame": {
+    "x": 20,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 280
+  },
+  {
+   "filename": "zeynep_tepki 2.aseprite",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 280
+  },
+  {
+   "filename": "zeynep_tepki 3.aseprite",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 280
+  },
+  {
+   "filename": "zeynep_tepki 4.aseprite",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 140
+  },
+  {
+   "filename": "zeynep_tepki 5.aseprite",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 140
+  },
+  {
+   "filename": "zeynep_tepki 6.aseprite",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 140
+  },
+  {
+   "filename": "zeynep_tepki 7.aseprite",
+   "frame": {
+    "x": 140,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 120
+  },
+  {
+   "filename": "zeynep_tepki 8.aseprite",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 120
+  },
+  {
+   "filename": "zeynep_tepki 9.aseprite",
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 320
+  },
+  {
+   "filename": "zeynep_tepki 10.aseprite",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 320
+  },
+  {
+   "filename": "zeynep_tepki 11.aseprite",
+   "frame": {
+    "x": 220,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  },
+  {
+   "filename": "zeynep_tepki 12.aseprite",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 20,
+    "h": 28
+   },
+   "duration": 160
+  }
+ ],
+ "meta": {
+  "image": "zeynep_tepki.png",
+  "size": {
+   "w": 260,
+   "h": 28
+  },
+  "frameTags": [
+   {
+    "name": "izle",
+    "from": 0,
+    "to": 3,
+    "direction": "forward"
+   },
+   {
+    "name": "gul",
+    "from": 4,
+    "to": 6,
+    "direction": "forward"
+   },
+   {
+    "name": "alkis",
+    "from": 7,
+    "to": 8,
+    "direction": "forward"
+   },
+   {
+    "name": "kizar",
+    "from": 9,
+    "to": 10,
+    "direction": "forward"
+   },
+   {
+    "name": "sasir",
+    "from": 11,
+    "to": 12,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Zeynep"
+   },
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}

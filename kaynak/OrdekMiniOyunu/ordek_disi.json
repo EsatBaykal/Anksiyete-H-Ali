@@ -1,0 +1,270 @@
+{
+ "frames": [
+  {
+   "filename": "ordek_disi 0.aseprite",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 150
+  },
+  {
+   "filename": "ordek_disi 1.aseprite",
+   "frame": {
+    "x": 20,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 150
+  },
+  {
+   "filename": "ordek_disi 2.aseprite",
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 150
+  },
+  {
+   "filename": "ordek_disi 3.aseprite",
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 150
+  },
+  {
+   "filename": "ordek_disi 4.aseprite",
+   "frame": {
+    "x": 80,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 200
+  },
+  {
+   "filename": "ordek_disi 5.aseprite",
+   "frame": {
+    "x": 100,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 200
+  },
+  {
+   "filename": "ordek_disi 6.aseprite",
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ordek_disi 7.aseprite",
+   "frame": {
+    "x": 140,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ordek_disi 8.aseprite",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 180
+  },
+  {
+   "filename": "ordek_disi 9.aseprite",
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 260
+  },
+  {
+   "filename": "ordek_disi 10.aseprite",
+   "frame": {
+    "x": 200,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ordek_disi 11.aseprite",
+   "frame": {
+    "x": 220,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ordek_disi 12.aseprite",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 160
+  },
+  {
+   "filename": "ordek_disi 13.aseprite",
+   "frame": {
+    "x": 260,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 200
+  },
+  {
+   "filename": "ordek_disi 14.aseprite",
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ordek_disi 15.aseprite",
+   "frame": {
+    "x": 300,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 140
+  },
+  {
+   "filename": "ordek_disi 16.aseprite",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 140
+  },
+  {
+   "filename": "ordek_disi 17.aseprite",
+   "frame": {
+    "x": 340,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 110
+  },
+  {
+   "filename": "ordek_disi 18.aseprite",
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 110
+  },
+  {
+   "filename": "ordek_disi 19.aseprite",
+   "frame": {
+    "x": 380,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 110
+  },
+  {
+   "filename": "ordek_disi 20.aseprite",
+   "frame": {
+    "x": 400,
+    "y": 0,
+    "w": 20,
+    "h": 18
+   },
+   "duration": 140
+  }
+ ],
+ "meta": {
+  "image": "ordek_disi.png",
+  "size": {
+   "w": 420,
+   "h": 18
+  },
+  "frameTags": [
+   {
+    "name": "yuz",
+    "from": 0,
+    "to": 3,
+    "direction": "forward"
+   },
+   {
+    "name": "fark_et",
+    "from": 4,
+    "to": 5,
+    "direction": "forward"
+   },
+   {
+    "name": "yem_kap",
+    "from": 6,
+    "to": 9,
+    "direction": "forward"
+   },
+   {
+    "name": "dal",
+    "from": 10,
+    "to": 13,
+    "direction": "forward"
+   },
+   {
+    "name": "cik",
+    "from": 14,
+    "to": 16,
+    "direction": "forward"
+   },
+   {
+    "name": "vak",
+    "from": 17,
+    "to": 20,
+    "direction": "forward"
+   }
+  ],
+  "layers": [
+   {
+    "name": "Su"
+   },
+   {
+    "name": "Kuş"
+   },
+   {
+    "name": "Efekt"
+   }
+  ]
+ }
+}
