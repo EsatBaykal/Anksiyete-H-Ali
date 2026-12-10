@@ -19,6 +19,8 @@ Anksiyete barı bölümler boyunca seninle gelir. Dolarsa A ve D ile nefes al, n
 
 ## Kontroller
 
+**Telefonda:** Ana menünün üstündeki **📱 Mobil** sekmesini seç (dokunmatik cihazlarda kendiliğinden seçilir). Ekranda sanal gamepad çıkar: sol altta yön tuşları (parmağını kaydırarak çapraz da basabilirsin), sağda A / E / X tuşları, üstte Menü. Tuş etiketleri sahneye göre değişir: dövüşte Yumruk / Tekme / Süper / Zıpla, Kaygı Canavarı'nda ⇄ Kay. Telefonu yan çevirince oyun tam ekran olur.
+
 | Tuş | Ne yapar |
 |---|---|
 | ← → ↑ ↓ veya WASD | Yürü |
