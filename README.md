@@ -13,7 +13,7 @@ Ali sabah alarmla uyanır. Giyinir, yüzünü yıkar, annesinin hazırladığı 
 1. **Otobüse yetiş:** Ev, kahvaltı, bozuk kaldırımlar.
 2. **Serviste ödev:** Yazarken arka koltuktan gelenlere dikkat et.
 3. **Okul:** Müdür kontrolü, marş, derste uyanık kalmaya çalış.
-4. **Okul çıkışı:** Zeynep'le yürü ya da tek başına doktora git.
+4. **Okul çıkışı:** Zeynep'le Kültür Parkı'ndan yürü (kestane, kedi sevme, ördeklere simit) ya da tek başına doktora git ve zihnindeki Kaygı Canavarı'yla yüzleş.
 
 Anksiyete barı bölümler boyunca seninle gelir. Dolarsa A ve D ile nefes al, nefes ver.
 
@@ -26,6 +26,8 @@ Anksiyete barı bölümler boyunca seninle gelir. Dolarsa A ve D ile nefes al, n
 | E / Enter | Etkileşim, konuşmayı geç |
 | X | Köpeğe simit at |
 
+**Ördeklere Simit (Kültür Parkı):** Boşluğu basılı tut, güç barı dolsun; ↑ ↓ ile hedefi kaydır, bırakınca simit parçası suya uçar. Ördekler ve yavrular kapışır, hırsız kaz çalar, utangaç kuğu ise sadece en yavaş atışa yaklaşır. X ile bitir.
+
 **Kaygı Canavarı dövüşü:** A/D yürü, W zıpla (havada bir daha W: çift zıplama), S eğil, J yumruk, K tekme. Sağa ya da sola iki kez hızlıca basınca o yöne kayarsın. Bar dolunca **L: Anksiyete Bükücü**. Saçın altın olur, ok tuşlarıyla arenada uçarsın.
 
 ![Kaygı Canavarı](ekran-kaygi-canavari.png)
@@ -34,7 +36,11 @@ Anksiyete barı bölümler boyunca seninle gelir. Dolarsa A ve D ile nefes al, n
 
 ## Çalıştırma
 
-Kurulum gerekmez. `index.html` dosyasını bir tarayıcıda açman yeterli. Oyun tek bir HTML dosyası ve iki JavaScript dosyasından (`school_ext.js`, `boss_ext.js`) oluşur. Görseller kodla çizilir, dışarıdan yalnızca Pixelify Sans yazı tipi (Google Fonts) yüklenir.
+Kurulum gerekmez. `index.html` dosyasını bir tarayıcıda açman yeterli. Oyun bir HTML dosyası ve JavaScript dosyalarından oluşur: `school_ext.js` (okul, yürüyüş), `boss_ext.js` (Kaygı Canavarı), `kedi_sprite.js` ve `ordek_sprite.js` (Aseprite sprite sheet'leri). Görsellerin çoğu kodla çizilir; kedi ve ördek mini oyunları Aseprite ile çizilmiş sprite'ları kullanır. Ördek oyununun katmanlı `.aseprite` kaynakları `kaynak/OrdekMiniOyunu/` klasöründe. Dışarıdan yalnızca Pixelify Sans yazı tipi (Google Fonts) yüklenir.
+
+## Ayarlar
+
+Ana menüden: ana ses, müzik, efektler, konuşma sesleri (karakterlere özgü piksel mırıltı), metin hızı, sohbet kutusu boyu, renk körü modu (protan/deutan/tritan), ekran sarsıntısı.
 
 ---
 

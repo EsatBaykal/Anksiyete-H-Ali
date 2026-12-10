@@ -220,7 +220,7 @@ SC.walkZ={enter(){Object.assign(WZ,{x:40,an:0,cam:0,s:0,open:false,ground:false,
   if(WZ.cat&&WZ.cat.ph==='out'){WZ.cat.outT-=dt;if(WZ.cat.outT<=0){WZ.cat.ph='end';catEnd()}return}
   if(WZ.endT>0){WZ.endT-=dt;if(WZ.endT<=0)go('evening');return}
   if(busy())return;
-  if(WZ.tq){const q=WZ.tq,L=q.lines[q.i][1];if(q.n<L.length){q.n=Math.min(L.length,q.n+dt*42);if(act())q.n=L.length}else if(act()){SFX.blip();q.i++;q.n=0;if(q.i>=q.lines.length){WZ.tq=null;q.cb&&q.cb()}}
+  if(WZ.tq){const q=WZ.tq,L=q.lines[q.i][1];if(q.n<L.length){const n0=q.n;q.n=Math.min(L.length,q.n+dt*42);if(window.voxRun){if(q._vi!==q.i){q._vi=q.i;q.vox=null;q.lc=0}const w=q.lines[q.i][0];window.voxRun(w,L,n0,q.n,q,/^\(/.test(L))}if(act())q.n=L.length}else if(act()){SFX.blip();q.i++;q.n=0;if(q.i>=q.lines.length){WZ.tq=null;q.cb&&q.cb()}}
    setHud('<span class=chip>E / Boşluk: devam</span>');return}
   if(WZ.cat&&WZ.cat.ph==='play')return catUpdate(dt);
   if(WZ.ground){if(act()){const it=GROUND[WZ.gi];it.on=1;WZ.gi++;st.anx=Math.max(0,st.anx-8);SFX.good();
@@ -276,7 +276,46 @@ function catUpdate(dt){const C=WZ.cat;C.t+=dt;C.msgT-=dt;C.hint-=dt;C.lean+=((C.
 function catEnd(){const ok=WZ.cat.res==='ok';WZ.cat.ph='done';if(!ok)GROUND[0].l='Kedinin kaçtığı duvar';
  if(ok){WZ.catHappy=true;st.anx=Math.max(0,st.anx-10);st.zBond++;wtalk([['','Kedi gözlerini kıstı ve mırlamaya başladı: mrrr... mrrr...'],['Zeynep','Aaa, mırlıyor! Seni sevdi Ali!'],['Ali','(Bir kedi beni sevdi. Bugün güzel bir gün.)'],['Zeynep','Fotoğrafı çektim. Sana da atarım.']])}
  else{WZ.catGone=true;st.anx=Math.min(99,st.anx+6);wtalk([['','HHHSSSS! Kedi kulaklarını yatırıp tısladı ve duvarın arkasına kaçtı.'],['Zeynep','Ay, kaçtı! Hahaha, olsun.'],['Zeynep','Kediler de bizim gibi. Bazen dokunulmak istemiyorlar.'],['Ali','(Kedi bile benden kaçtı. ...Ama Zeynep güldü. O da bir şey.)']])}}
-function catDraw(){const C=WZ.cat,v=CATV[5],hiss=C.res==='hiss'||C.ang>70,purring=C.res==='ok'||(C.purr>40&&!hiss);
+// --- Aseprite sprite'ları: calico kedi + Ali'nin 3D eli (kedi_sprite.js) ---
+(function(){if(document.querySelector('script[data-kedi]'))return;const s=document.createElement('script');s.src='kedi_sprite.js';s.dataset.kedi=1;document.head.appendChild(s)})();
+function sprNow(){return performance.now()/1000}
+function sprSet(o,tag){if(o.tag!==tag){o.tag=tag;o.t0=sprNow()}}
+function sprF(M,o,loop){const r=M.tags[o.tag],a=r[0],b=r[1];let tot=0;for(let i=a;i<=b;i++)tot+=M.ms[i];let ms=(sprNow()-o.t0)*1000;o.done=ms>=tot;if(loop)ms%=tot;else if(o.done)return b;
+ for(let i=a;i<=b;i++){if(ms<M.ms[i])return i;ms-=M.ms[i]}return b}
+function catDrawSpr(){const C=WZ.cat,K=window.KEDI_SPR,hiss=C.res==='hiss'||C.ang>70,now=sprNow();
+ if(!C.sc){C.sc={tag:'bekle',t0:now};C.sh={tag:'bekle',t0:now};C.blink=now+2}
+ const lv=C.ph==='out'&&C.res==='hiss'?(2.2-C.outT)*160:0;
+ c.fillStyle='rgba(20,14,30,.55)';c.fillRect(0,0,W,H);const g=c.createRadialGradient(160,96,10,160,96,120);g.addColorStop(0,'rgba(255,190,140,.5)');g.addColorStop(1,'rgba(255,190,140,0)');c.fillStyle=g;c.fillRect(0,0,W,H);
+ const pet=C.ph==='play'&&C.on,z=pet?catZone(C.hx,C.hy):null,bad=z&&CZ[z]&&!CZ[z].g;
+ // kedi durumu
+ let ct;
+ if(C.ph==='out')ct=C.res==='ok'?'mutlu':'tisla';
+ else if(hiss)ct='tisla';
+ else if(pet&&z===C.want&&C.purr>15)ct='mirla';
+ else if(C.ang>35||bad)ct='rahatsiz';
+ else if(C.ph==='play'&&C.hint>0&&C.want.endsWith('L'))ct='egil_sol';
+ else if(C.ph==='play'&&C.hint>0&&C.want.endsWith('R'))ct='egil_sag';
+ else if(C.purr>60)ct='mirla';
+ else ct=C.sc.tag==='kirp'&&!C.sc.done?'kirp':'bekle';
+ if(ct==='bekle'&&now>C.blink){ct='kirp';C.blink=now+2.4+Math.random()*2.5;C.sc.tag=''}
+ sprSet(C.sc,ct);const cl=!(ct==='kirp'||ct.startsWith('egil')),cf=sprF(K.cat,C.sc,cl);
+ const shake=hiss&&C.ph==='play'?Math.round((Math.random()-.5)*2):0;
+ c.drawImage(K.cat.img,cf*K.cat.w,0,K.cat.w,K.cat.h,Math.round(96+lv+shake),24,K.cat.w,K.cat.h);
+ if(C.ph==='play'&&C.hint>0&&Math.floor(now*4)%2){const w=CZ[C.want];heart(w.x,w.y-w.r-4,1,'#ff9ab0')}
+ if(hiss)txt('HHSSSS!',262,96,'#ff6a6a',12);
+ // el durumu
+ if(C.ph==='play'||C.ph==='out'){let ht;
+  if(C.ph==='out')ht=C.res==='ok'?'mutlu':'irkil';
+  else if(bad){ht='irkil';C.irkT=now+.5}
+  else if(C.irkT&&now<C.irkT)ht='irkil';
+  else if(pet&&z===C.want)ht=(C.want==='cene'||C.want.startsWith('yanak'))?'kasi':'oksa';
+  else if(pet)ht=z?'oksa':'pat';
+  else ht=C.ang>50?'titre':'bekle';
+  sprSet(C.sh,ht);const hf=sprF(K.hand,C.sh,ht!=='irkil');
+  const hx=Math.round(C.ph==='out'?C.ohx:C.hx),hy=Math.round(C.ph==='out'?C.ohy:C.hy);if(C.ph==='play'){C.ohx=C.hx;C.ohy=C.hy}
+  c.drawImage(K.hand.img,hf*K.hand.w,0,K.hand.w,K.hand.h,hx-K.hand.hot[0],hy-K.hand.hot[1],K.hand.w,K.hand.h)}
+ if(C.ph==='play'&&C.msgT>0)speech(70,48,C.msg,C.msg,false)}
+function catDraw(){if(window.KEDI_SPR&&KEDI_SPR.cat.img.ok&&KEDI_SPR.hand.img.ok)return catDrawSpr();const C=WZ.cat,v=CATV[5],hiss=C.res==='hiss'||C.ang>70,purring=C.res==='ok'||(C.purr>40&&!hiss);
  const lv=C.ph==='out'&&C.res==='hiss'?(2.2-C.outT)*160:0;
  c.fillStyle='rgba(20,14,30,.55)';c.fillRect(0,0,W,H);const g=c.createRadialGradient(160,96,10,160,96,120);g.addColorStop(0,'rgba(255,190,140,.5)');g.addColorStop(1,'rgba(255,190,140,0)');c.fillStyle=g;c.fillRect(0,0,W,H);
  c.save();c.translate(lv+C.lean+(hiss?(Math.random()-.5)*2:0)+(purring?Math.sin(C.t*40)*.6:0),0);
@@ -784,8 +823,9 @@ function quizRender(){const Q=QZ.Q,L=LX.L,items=quizItems();QZ.sel=Math.min(QZ.s
  const opt=i=>{const sel=items[QZ.sel]&&items[QZ.sel].t==='o'&&items[QZ.sel].i===i,gone=QZ.gone.includes(i);let cls='qo';if(sel)cls+=' on';if(QZ.res){if(i===Q.a)cls+=' ok';else if(i===QZ.res.pick)cls+=' no'}
   return`<button class="${cls}" data-o=${i} ${gone?'disabled':''}><b>${ab[i]}:</b> ${gone?'':Q.o[i]}</button>`};
  const jk=JK.map(j=>{const used=!st.jk[j[0]],sel=items[QZ.sel]&&items[QZ.sel].k===j[0];return`<button class="qj${sel?' on':''}" data-j=${j[0]} ${used||QZ.ph!=='pick'?'disabled':''}>${used?'<s>'+j[1]+'</s>':j[1]}</button>`}).join('');
- const conf=QZ.ph==='confirm'?`<div class=qc>Son kararın mı? <button class=go data-c=1>Evet</button><button class=alt data-c=0>Hayır</button></div>`:'';
- showPanel(`<div class="card qz"><div class=qh><span>${L.n} · ${L.tn}</span><span class=qt>${Math.max(0,Math.ceil(QZ.time))} sn</span></div><p class=qq>${Q.q}</p><div class=qg>${[0,1,2,3].map(opt).join('')}</div><div class=qjs>${jk}</div>${conf}<small>↑ ↓ seç · E onayla · jokerler gün boyu birer kez</small></div>`,'center');
+ const conf=`<div class=qc style="visibility:${QZ.ph==='confirm'?'visible':'hidden'}">Son kararın mı? <button class=go data-c=1>Evet</button><button class=alt data-c=0>Hayır</button></div>`;
+ const first=!(panel&&!panel.hidden&&panel.querySelector('.card.qz'));
+ showPanel(`<div class="card qz${first?'':' still'}"><div class=qh><span>${L.n} · ${L.tn}</span><span class=qt>${Math.max(0,Math.ceil(QZ.time))} sn</span></div><p class=qq>${Q.q}</p><div class=qg>${[0,1,2,3].map(opt).join('')}</div><div class=qjs>${jk}</div>${conf}<small>↑ ↓ seç · E onayla · jokerler gün boyu birer kez</small></div>`,'center');
  panelClick=b=>{const d=b.dataset;if(d.c!=null){quizConfirm(d.c==='1');return}if(QZ.ph!=='pick')return;if(d.o!=null){QZ.pend=+d.o;QZ.ph='confirm';quizRender()}else if(d.j)useJoker(d.j)}}
 function quizUpdate(dt){if(busy())return;if(QZ.ph==='reveal'){QZ.rt-=dt;if(QZ.rt<=0)quizAfter();return}
  if(QZ.ph==='pick'){QZ.time-=dt;if(Math.ceil(QZ.time)!==QZ.shownT)quizRender();if(QZ.time<=0){QZ.pend=-1;quizConfirm(true);return}
@@ -813,6 +853,7 @@ function useJoker(k){if(!st.jk[k]||QZ.ph!=='pick')return;st.jk[k]=0;const L=LX.L
  else{st.odevQ.push(L.n);st.quiz.push(L.n+': ödev olarak aldı');quizClose([['Ali','Hocam, ben bunu nasıl bilmem? Bu bana ödev olsun, yarın araştırıp getireyim.'],[L.tn,L.tk==='old'?'Hıh! Not ettim evladım. Yarın tahtada anlatacaksın, sınıfa.':'Tamam Ali, defterine yaz. Yarın sen anlatacaksın.'],['Ali','(Yarının Ali’si düşünsün.)']])}}
 // --- quiz CSS ---
 {const css=document.createElement('style');css.textContent=`
+.card.qz.still{animation:none!important}
 .card.qz{background:linear-gradient(#1a2058,#0c1038);color:#fff;border-color:#e0a526;font-size:.86em}
 .qz .qh{display:flex;justify-content:space-between;color:#ffd86b;font-weight:700}.qz .qt{background:#b3262e;padding:0 .5em;border-radius:3px}
 .qz .qq{background:#0a0d2c;border:2px solid #6a8ad0;border-radius:20px;padding:.45em .9em;margin:.4em 0;text-align:center}
