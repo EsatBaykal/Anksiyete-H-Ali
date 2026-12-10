@@ -17,6 +17,12 @@ Ali sabah alarmla uyanır. Giyinir, yüzünü yıkar, annesinin hazırladığı 
 
 Anksiyete barı bölümler boyunca seninle gelir. Dolarsa A ve D ile nefes al, nefes ver.
 
+## Diller
+
+Oyun 10 dilde oynanabilir: Türkçe, English, Español, Português (BR), Русский, Deutsch, Français, 简体中文, 日本語, 한국어. Ana menüdeki **🌐 Dil · Language** ile seçilir; ilk açılışta tarayıcının dili otomatik seçilir. Çeviriler `lang/` klasöründe.
+
+*Available in 10 languages: Turkish, English, Spanish, Brazilian Portuguese, Russian, German, French, Simplified Chinese, Japanese and Korean. Pick one from **🌐 Dil · Language** on the main menu; your browser language is chosen automatically the first time.*
+
 ## Kontroller
 
 **Telefonda:** Ana menünün üstündeki **📱 Mobil** sekmesini seç (dokunmatik cihazlarda kendiliğinden seçilir). Ekranda sanal gamepad çıkar: sol altta yön tuşları (parmağını kaydırarak çapraz da basabilirsin), sağda A / E / X tuşları, üstte Menü. Tuş etiketleri sahneye göre değişir: dövüşte Yumruk / Tekme / Süper / Zıpla, Kaygı Canavarı'nda ⇄ Kay. Telefonu yan çevirince oyun tam ekran olur.

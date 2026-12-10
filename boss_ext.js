@@ -414,7 +414,7 @@ function drawAliF(t){
 // ---------- düşünce bulutları ----------
 const THOUGHTS=[['Ya annemle babamı hayal kırıklığına uğratırsam?','HAYAL KIRIKLIĞI'],['Ya okulda başarısız olursam?','BAŞARISIZLIK'],['Ya ileride hiçbir yere varamazsam?','GELECEK'],['Bu ülkede benim için bir gelecek var mı?','ÜLKE'],['Ya kimse beni sevmezse? Onaylamazsa?','SEVİLMEMEK']];
 const THPOS=[[OFF+56,46],[OFF+262,40],[OFF+44,96],[OFF+270,92],[OFF+160,26]];
-function wrapT(s,mw,size){c.font=`600 ${size}px "Pixelify Sans",monospace`;const w=s.split(' '),L=[];let l='';for(const x of w){const tt=l?l+' '+x:x;if(c.measureText(tt).width>mw&&l){L.push(l);l=x}else l=tt}if(l)L.push(l);return L}
+function wrapT(s,mw,size){if(window.TR)s=window.TR(s);c.font=`600 ${size}px "Pixelify Sans",monospace`;const w=window.TRsplit?window.TRsplit(s):s.split(' '),SP=window.TRsep?window.TRsep():' ',L=[];let l='';for(const x of w){const tt=l?l+SP+x:x;if(c.measureText(tt).width>mw&&l){L.push(l);l=x}else l=tt}if(l)L.push(l);return L}
 function drawCloud(T,t){const a=Math.min(1,T.t/.6)*(1-(T.melt||0));if(a<=0)return;c.globalAlpha=a;const big=T.i===4?1.25:1,L=T.L,w=Math.max(...L.map(l=>{c.font='600 6px "Pixelify Sans",monospace';return c.measureText(l).width}))+14,h=L.length*8+10;
  const x=T.x,y=T.y+Math.sin(t*1.2+T.i)*2+(T.melt||0)*30;
  c.globalAlpha=a*.35;for(let k=0;k<9;k++){const ox=(k/8-.5)*w*.95,oy=Math.sin(k*1.7)*h*.25,r=h*.5*big*(.7+.3*Math.sin(t*2+k));circ(x+ox,y+oy,r+4,T.i===4?'#ff3a8a':'#7a3ac8')}c.globalAlpha=a;

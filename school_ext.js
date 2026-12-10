@@ -201,7 +201,7 @@ function drawZeyW(x,y,dir,t,f,hcol){
  P(11,9,1,6,'#c0803a');P(9,9,2,1,'#c0803a');
  P(5,9,2,1,SKIN);P(3,2,6,7,SKIN);P(7,4,1,2,'#1a1010');P(8,4,1,1,'#fff');P(8,3,1,1,'#1a1010');P(7,7,2,1,'#e08a8a');P(8,6,1,1,'#f0a0a0');
  const hc=hcol||'#1e1210';P(2,0,8,2,hc);P(2,2,2,5,hc);P(1+sw,3,2,11,hc);P(0+sw,7,2,6,hc);P(4,2,4,1,hc);P(9,1,1,3,hc);P(3,0,2,1,'#d03040')}
-function wrapLines(s,maxw){c.font='600 6px Pixelify Sans,monospace';const out=[];let line='';for(const w of s.split(' ')){const tt2=line?line+' '+w:w;if(c.measureText(tt2).width>maxw&&line){out.push(line);line=w}else line=tt2}if(line)out.push(line);return out}
+function wrapLines(s,maxw){if(window.TR)s=window.TR(s);c.font='600 6px Pixelify Sans,monospace';const out=[];let line='';const SP=window.TRsep?window.TRsep():' ';for(const w of (window.TRsplit?window.TRsplit(s):s.split(' '))){const tt2=line?line+SP+w:w;if(c.measureText(tt2).width>maxw&&line){out.push(line);line=w}else line=tt2}if(line)out.push(line);return out}
 function speech(x,y,s,full,thought){const L=wrapLines(full,128),shown=wrapLines(s,128);c.font='600 6px Pixelify Sans,monospace';const w=Math.max(...L.map(l=>c.measureText(l).width))+10,h=L.length*8+5;
  let bx=Math.round(clamp(x-w/2,3,W-w-3)),by=Math.round(y-h-6);
  const bg=thought?'#eef0fa':'#fffdf6';R(bx-1,by-1,w+2,h+2,'#1f2747');R(bx,by,w,h,bg);
@@ -210,7 +210,7 @@ function speech(x,y,s,full,thought){const L=wrapLines(full,128),shown=wrapLines(
  if(s.length>=full.length&&Math.floor(performance.now()/350)%2)R(bx+w-6,by+h-4,3,2,'#b3262e')}
 const WZ={};
 const GROUND=[{x:548,y:126,l:'Duvardaki üç renkli kedi'},{x:600,y:96,l:'Sararmış bir çınar'},{x:650,y:124,l:'Simitçi tezgahı'},{x:575,y:44,l:'Gökyüzünde bir martı'},{x:520,y:30,l:'Pembe bir bulut'}];
-function wtalk(lines,cb){WZ.tq={lines,i:0,n:0,cb}}
+function wtalk(lines,cb){WZ.tq={lines:window.trLines?window.trLines(lines):lines,i:0,n:0,cb}}
 function wzOverlay(){if(WZ.tq){const q=WZ.tq,[who,line]=q.lines[q.i],s=line.slice(0,Math.floor(q.n)),ax=WZ.x-WZ.cam;
   if(who==='Ali')speech(ax,124,s,line,line[0]==='(');else if(who==='Zeynep')speech(ax+16,123,s,line,false);
   else{const Ls=wrapLines(line,240);R(30,18,260,Ls.length*8+8,'rgba(20,14,30,.85)');wrapLines(s,240).forEach((l,i)=>txt(l,160,25+i*8,'#fbe7c0',6,'center',600))}}
